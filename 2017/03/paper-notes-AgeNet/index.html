@@ -31,17 +31,18 @@
 <meta property="og:site_name" content="TS&#39; Blog">
 <meta property="og:description" content="摘要：这篇论文要解决的问题是表观年龄估计，即从给定人脸的图片估计该人的外表年龄，而非真实年龄（某个人可能实际50岁，但是在标注者眼中看起来像35岁），面临的最大问题是表观年龄数据样本少。">
 <meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://tang.su/images/paper-notes/AgeNet/pic1.png">
 <meta property="og:image" content="https://tang.su/images/paper-notes/AgeNet/pic2.png">
 <meta property="og:image" content="https://tang.su/images/paper-notes/AgeNet/pic3.png">
 <meta property="og:image" content="https://tang.su/images/paper-notes/AgeNet/pic4.png">
 <meta property="og:image" content="https://tang.su/images/paper-notes/AgeNet/pic5.png">
 <meta property="og:image" content="https://tang.su/images/paper-notes/AgeNet/pic6.png">
 <meta property="article:published_time" content="2017-03-31T06:55:13.000Z">
-<meta property="article:modified_time" content="2024-04-05T13:46:42.440Z">
+<meta property="article:modified_time" content="2026-12-14T14:50:12.777Z">
 <meta property="article:author" content="TS">
 <meta property="article:tag" content="AgeNet">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://tang.su/images/paper-notes/AgeNet/pic2.png">
+<meta name="twitter:image" content="https://tang.su/images/paper-notes/AgeNet/pic1.png">
 
 
 <link rel="canonical" href="https://tang.su/2017/03/paper-notes-AgeNet/">
@@ -272,7 +273,7 @@ Classifier</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="n
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">更新于</span>
-      <time title="修改时间：2024-04-05 21:46:42" itemprop="dateModified" datetime="2024-04-05T21:46:42+08:00">2024-04-05</time>
+      <time title="修改时间：2026-12-14 22:50:12" itemprop="dateModified" datetime="2026-12-14T22:50:12+08:00">2026-12-14</time>
     </span>
     <span class="post-meta-item">
       <span class="post-meta-item-icon">
@@ -330,9 +331,7 @@ distribution)的分类模型</strong>，两种模型都使用深度卷积神经�
 Looking at People
 Challenge提供的表观年龄数据集，总共包含了4699张图像，每一张图像带有一个均值标注以及标注的标准差。</p>
 <figure>
-<img
-src="https://tva1.sinaimg.cn/large/006y8mN6ly1g6y5giv35aj30fe09dgsk.jpg"
-alt="1490944367700" loading="lazy" />
+<img src="/images/paper-notes/AgeNet/pic1.png" alt="1490944367700" loading="lazy" />
 <figcaption aria-hidden="true">1490944367700</figcaption>
 </figure>
 <p>然后介绍一下常见的<strong>对年龄进行编码的方式</strong>：</p>
